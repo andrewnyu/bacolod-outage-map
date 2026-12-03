@@ -4,7 +4,7 @@
  */
 
 const SCHEDULE = {
-  fetchedAt: "2026-12-02T06:42:22.586Z",
+  fetchedAt: "2026-12-03T04:25:44.721Z",
   sourceDate: "27 November 2026",
   source: {"url":"https://www.facebook.com/photo.php?fbid=122241271352048473","label":"View the source post on Facebook"},
   rotation: {
